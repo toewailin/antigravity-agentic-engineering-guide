@@ -1,0 +1,7 @@
+title: Agentic Software Engineering with Antigravity
+description: A Production-Grade Developer User Guide for AI-Assisted Full-Stack Implementation
+theme: jekyll-theme-minimal
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
